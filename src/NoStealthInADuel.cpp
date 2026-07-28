@@ -1,18 +1,20 @@
 #include "bzfsAPI.h"
 
-class NoStealthInADuel : public bz_Plugin {
-public:
-  const char *Name() override;
+namespace {
+  class NoStealthInADuel : public bz_Plugin {
+  public:
+    const char *Name() override;
 
-  void Init(const char *config) override;
+    void Init(const char *config) override;
 
-  void Cleanup() override;
+    void Cleanup() override;
 
-  void Event(bz_EventData *eventData) override;
+    void Event(bz_EventData *eventData) override;
 
-private:
-  std::vector<std::string> bannedFlags;
-};
+  private:
+    std::vector<std::string> bannedFlags;
+  };
+}
 
 BZ_PLUGIN(NoStealthInADuel)
 
