@@ -6,5 +6,9 @@ Prevent `stealth` in a 1v1
 - default to tracking `stealth`, but can be given an explicit array of flags to track
 
 ```sh
+-loadplugin NoStealthInADuel.so
+```
+
+```sh
 -loadplugin NoStealthInADuel.so,ST:SW:L
 ```

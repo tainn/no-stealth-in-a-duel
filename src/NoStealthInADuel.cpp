@@ -19,7 +19,7 @@ namespace {
 BZ_PLUGIN(NoStealthInADuel)
 
 const char *NoStealthInADuel::Name() {
-  return "NoStealthInADuel 0.2.0";
+  return "NoStealthInADuel 0.2.2";
 }
 
 void NoStealthInADuel::Init(const char *config) {
