@@ -10,5 +10,5 @@ Prevent `stealth` in a 1v1
 ```
 
 ```sh
--loadplugin NoStealthInADuel.so,ST:SW:L
+-loadplugin NoStealthInADuel.so,ST:WG:L
 ```
